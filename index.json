@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T20:25:35.584218200+09:00",
+  "updatedAt": "2026-12-10T20:29:02.330593300+09:00",
   "topics": [
+    {
+      "id": "20261210_202902_asking-for-the-toilets-in-a",
+      "topic": "영국 백화점에서 직원에게 화장실 묻기",
+      "titleEn": "Asking for the Toilets in a UK Department Store",
+      "titleKo": "영국 백화점에서 직원에게 화장실 묻기",
+      "category": "Shopping",
+      "level": "intermediate",
+      "episodeCount": 3,
+      "lineCount": 16,
+      "patternCount": 5,
+      "createdAt": "2026-12-10T20:29:02.062204300+09:00",
+      "path": "scripts/20261210_202902_asking-for-the-toilets-in-a.json"
+    },
     {
       "id": "20261210_202535_asking-where-to-catch-an-ube",
       "topic": "공항에서 우버타는 곳 물어보기",

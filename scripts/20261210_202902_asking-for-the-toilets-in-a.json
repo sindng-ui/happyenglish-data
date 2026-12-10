@@ -1,0 +1,262 @@
+{
+  "id": "20261210_202902_asking-for-the-toilets-in-a",
+  "topic": "영국 백화점에서 직원에게 화장실 묻기",
+  "titleEn": "Asking for the Toilets in a UK Department Store",
+  "titleKo": "영국 백화점에서 직원에게 화장실 묻기",
+  "category": "Shopping",
+  "level": "intermediate",
+  "summaryKo": "영국 백화점에서 층별 화장실 위치를 묻고, 길 안내를 이해하며, 가족 화장실이나 편의시설을 문의할 때 쓰는 자연스러운 영국식 일상 회화입니다.",
+  "createdAt": "2026-12-10T20:29:02.062204300+09:00",
+  "episodes": [
+    {
+      "id": "ep1",
+      "titleKo": "상황 1. 1층에서 가장 가까운 화장실 위치 묻기",
+      "titleEn": "Asking for the Nearest Toilets on the Ground Floor",
+      "contextKo": "백화점 1층(Ground floor)에서 직원에게 화장실이 어디 있는지 물어보는 상황입니다.",
+      "lines": [
+        {
+          "id": "ep1_l1",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Excuse me, could you tell me where the toilets are?",
+          "ko": "실례지만, 화장실이 어디 있는지 알려주실 수 있나요?",
+          "nuanceKo": "영국에서는 restroom보다 toilets나 loos를 훨씬 자주 씁니다.",
+          "highlight": "could you tell me where"
+        },
+        {
+          "id": "ep1_l2",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "Sure, we don't actually have any on the ground floor.",
+          "ko": "네, 사실 1층에는 화장실이 없습니다.",
+          "nuanceKo": "영국 건물에서 1층은 ground floor라고 부릅니다.",
+          "highlight": "on the ground floor"
+        },
+        {
+          "id": "ep1_l3",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Oh, I see. Which floor should I head to?",
+          "ko": "아, 그렇군요. 몇 층으로 가면 될까요?",
+          "nuanceKo": "go to 대신 head to를 쓰면 원어민처럼 자연스럽습니다.",
+          "highlight": "Which floor should I head to?"
+        },
+        {
+          "id": "ep1_l4",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "They're up on the second floor, right next to the café.",
+          "ko": "3층(영국식 2nd floor)으로 올라가시면 카페 바로 옆에 있습니다.",
+          "nuanceKo": "영국의 second floor는 한국 기준 3층을 의미합니다.",
+          "highlight": "right next to"
+        },
+        {
+          "id": "ep1_l5",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Got it, are the escalators just over there?",
+          "ko": "알겠습니다. 에스컬레이터가 바로 저쪽에 있나요?",
+          "nuanceKo": "손짓하며 가까운 위치를 확인할 때 쓰는 가벼운 표현입니다.",
+          "highlight": "just over there"
+        },
+        {
+          "id": "ep1_l6",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "Yes, straight ahead on your right. You can't miss them.",
+          "ko": "네, 직진하시면 오른쪽에 있어요. 금방 찾으실 거예요.",
+          "nuanceKo": "표지판이나 시설이 눈에 잘 띈다고 안심시킬 때 자주 씁니다.",
+          "highlight": "You can't miss them."
+        }
+      ]
+    },
+    {
+      "id": "ep2",
+      "titleKo": "상황 2. 안내받은 층에서 화장실을 못 찾아 다시 묻기",
+      "titleEn": "Asking Again When You Can't Spot the Toilets",
+      "contextKo": "안내받은 층에 올라왔지만 화장실이 보이지 않아 다른 직원에게 구체적인 방향을 묻는 상황입니다.",
+      "lines": [
+        {
+          "id": "ep2_l1",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Hi, sorry to bother you. I'm looking for the loos.",
+          "ko": "안녕하세요, 방해해서 죄송한데 화장실을 찾고 있어요.",
+          "nuanceKo": "loo는 영국에서 화장실을 뜻하는 아주 흔한 일상어입니다.",
+          "highlight": "sorry to bother you"
+        },
+        {
+          "id": "ep2_l2",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "No trouble at all. Walk straight past the menswear section.",
+          "ko": "전혀 괜찮습니다. 남성복 코너를 지나서 쭉 걸어가세요.",
+          "nuanceKo": "괜찮다고 정중하고 친절하게 답할 때 쓰는 영국식 표현입니다.",
+          "highlight": "No trouble at all."
+        },
+        {
+          "id": "ep2_l3",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Okay, and then do I turn left or right?",
+          "ko": "네, 그리고 나서 왼쪽으로 도나요, 오른쪽으로 도나요?",
+          "nuanceKo": "길 안내를 들으며 다음 방향을 분명히 확인할 때 좋습니다.",
+          "highlight": "do I turn left or right?"
+        },
+        {
+          "id": "ep2_l4",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "Take a left at the end of the aisle, and they're round the corner.",
+          "ko": "통로 끝에서 왼쪽으로 도시면 코너 돌아서 바로 있습니다.",
+          "nuanceKo": "영국에서는 around 대신 round the corner라고 자주 말합니다.",
+          "highlight": "round the corner"
+        },
+        {
+          "id": "ep2_l5",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Brilliant, thank you so much for your help.",
+          "ko": "좋아요, 도와주셔서 정말 감사합니다.",
+          "nuanceKo": "brilliant는 영국인들이 '좋아요, 완벽해요'라는 뜻으로 입에 달고 쓰는 말입니다.",
+          "highlight": "Brilliant"
+        }
+      ]
+    },
+    {
+      "id": "ep3",
+      "titleKo": "상황 3. 기저귀 갈이대와 출입 방법 문의하기",
+      "titleEn": "Asking About Baby-Changing Facilities",
+      "contextKo": "유아 동반 시 기저귀 갈이대가 있는 가족 화장실 위치와 비밀번호가 필요한지 묻는 상황입니다.",
+      "lines": [
+        {
+          "id": "ep3_l1",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Excuse me, do you know if there are baby-changing facilities nearby?",
+          "ko": "실례지만, 이 근처에 기저귀 갈이대가 있는 화장실이 있나요?",
+          "nuanceKo": "시설 유무를 정중하게 물어볼 때 가장 쓰기 좋은 패턴입니다.",
+          "highlight": "do you know if there are"
+        },
+        {
+          "id": "ep3_l2",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "Yes, there's a family room just opposite the main lifts.",
+          "ko": "네, 중앙 엘리베이터 바로 맞은편에 가족실이 있습니다.",
+          "nuanceKo": "영국에서는 엘리베이터를 elevator가 아니라 lift라고 부릅니다.",
+          "highlight": "just opposite"
+        },
+        {
+          "id": "ep3_l3",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Do I need a code or anything to get in?",
+          "ko": "들어가려면 비밀번호 같은 게 필요한가요?",
+          "nuanceKo": "or anything을 붙이면 '혹시 ~같은 거'라는 부드러운 뉘앙스가 됩니다.",
+          "highlight": "Do I need a code or anything"
+        },
+        {
+          "id": "ep3_l4",
+          "speaker": "Staff",
+          "speakerRole": "직원",
+          "en": "No, it's unlocked, though you might have to push the door quite hard.",
+          "ko": "아니요, 열려 있어요. 다만 문이 꽤 무거워서 세게 미셔야 할 수도 있습니다.",
+          "nuanceKo": "상대방에게 미리 참고 사항을 부드럽게 알려줄 때 유용합니다.",
+          "highlight": "you might have to"
+        },
+        {
+          "id": "ep3_l5",
+          "speaker": "Customer",
+          "speakerRole": "손님",
+          "en": "Good to know! Cheers for that.",
+          "ko": "알려주셔서 감사해요! 고맙습니다.",
+          "nuanceKo": "cheers는 영국에서 가볍게 '고마워요'라고 인사할 때 매우 자주 씁니다.",
+          "highlight": "Cheers for that."
+        }
+      ]
+    }
+  ],
+  "keyPatterns": [
+    {
+      "id": "pat1",
+      "pattern": "Could you tell me where ...?",
+      "meaningKo": "~가 어디 있는지 알려주실 수 있나요?",
+      "usageTipKo": "직접적으로 'Where is...?'라고 묻는 것보다 훨씬 정중하고 자연스럽게 들립니다.",
+      "examples": [
+        {
+          "en": "Could you tell me where the fitting rooms are?",
+          "ko": "탈의실이 어디 있는지 알려주실 수 있나요?"
+        },
+        {
+          "en": "Could you tell me where the lift is?",
+          "ko": "엘리베이터가 어디 있는지 알려주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "pat2",
+      "pattern": "right next to ...",
+      "meaningKo": "~ 바로 옆에",
+      "usageTipKo": "단순히 next to보다 '바로 옆'이라는 뉘앙스를 강조해 위치를 설명할 때 자주 씁니다.",
+      "examples": [
+        {
+          "en": "The customer service desk is right next to the exit.",
+          "ko": "고객 서비스 데스크는 출구 바로 옆에 있어요."
+        },
+        {
+          "en": "There's a cash machine right next to the entrance.",
+          "ko": "입구 바로 옆에 현금인출기가 있어요."
+        }
+      ]
+    },
+    {
+      "id": "pat3",
+      "pattern": "round the corner",
+      "meaningKo": "코너를 돌아서 바로 (근처에)",
+      "usageTipKo": "영국식 회화에서는 around 대신 round를 훨씬 자주 사용합니다.",
+      "examples": [
+        {
+          "en": "The tube station is just round the corner.",
+          "ko": "지하철역은 코너만 돌면 바로 있어요."
+        },
+        {
+          "en": "You'll find the shoe department round the corner.",
+          "ko": "코너를 도시면 신발 매장이 나올 거예요."
+        }
+      ]
+    },
+    {
+      "id": "pat4",
+      "pattern": "Do you know if there are ...?",
+      "meaningKo": "혹시 ~가 있는지 아시나요?",
+      "usageTipKo": "백화점이나 카페에서 특정 시설이나 물건이 있는지 물어볼 때 만능으로 쓸 수 있습니다.",
+      "examples": [
+        {
+          "en": "Do you know if there are any lockers here?",
+          "ko": "혹시 여기에 물품 보관함이 있는지 아시나요?"
+        },
+        {
+          "en": "Do you know if there's a tax refund desk?",
+          "ko": "세금 환급 데스크가 있는지 아시나요?"
+        }
+      ]
+    },
+    {
+      "id": "pat5",
+      "pattern": "Cheers for ...",
+      "meaningKo": "~에 대해 고마워요",
+      "usageTipKo": "영국에서 점원이나 지인에게 가볍고 친근하게 감사를 표할 때 매우 자연스러운 표현입니다.",
+      "examples": [
+        {
+          "en": "Cheers for the directions!",
+          "ko": "길 알려주셔서 고마워요!"
+        },
+        {
+          "en": "Cheers for your help, have a lovely day.",
+          "ko": "도와주셔서 감사해요, 좋은 하루 보내세요."
+        }
+      ]
+    }
+  ]
+}
