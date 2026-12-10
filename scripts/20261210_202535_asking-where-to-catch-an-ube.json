@@ -1,0 +1,262 @@
+{
+  "id": "20261210_202535_asking-where-to-catch-an-ube",
+  "topic": "공항에서 우버타는 곳 물어보기",
+  "titleEn": "Asking Where to Catch an Uber at the Airport",
+  "titleKo": "공항에서 우버 타는 곳 물어보기",
+  "category": "Travel",
+  "level": "beginner",
+  "summaryKo": "공항에 도착해서 직원이나 경비원에게 우버 픽업 존 위치를 묻고, 기사님과 전화로 위치를 맞추는 초급 회화 표현을 배웁니다.",
+  "createdAt": "2026-12-10T20:25:35.352808200+09:00",
+  "episodes": [
+    {
+      "id": "ep1",
+      "titleKo": "상황 1. 수하물 찾는 곳에서 직원에게 물어보기",
+      "titleEn": "Asking Staff at Baggage Claim",
+      "contextKo": "짐을 찾은 뒤 우버 타는 곳으로 가기 위해 공항 직원에게 길을 묻는 상황입니다.",
+      "lines": [
+        {
+          "id": "ep1_l1",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Excuse me, where do I catch an Uber?",
+          "ko": "실례지만, 우버는 어디서 타나요?",
+          "nuanceKo": "가장 간단하고 자연스럽게 타는 곳을 묻는 표현입니다.",
+          "highlight": "where do I catch"
+        },
+        {
+          "id": "ep1_l2",
+          "speaker": "Staff",
+          "speakerRole": "공항 직원",
+          "en": "Go out Door 3 and cross the street.",
+          "ko": "3번 출구로 나가서 길을 건너세요.",
+          "nuanceKo": "방향을 짧고 명확하게 알려줄 때 자주 씁니다.",
+          "highlight": "Go out Door 3"
+        },
+        {
+          "id": "ep1_l3",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Got it. Is there a sign for Uber?",
+          "ko": "알겠습니다. 우버 표지판이 있나요?",
+          "nuanceKo": "상대방 말을 이해했을 때 가볍게 대답하는 말입니다.",
+          "highlight": "Is there a sign for"
+        },
+        {
+          "id": "ep1_l4",
+          "speaker": "Staff",
+          "speakerRole": "공항 직원",
+          "en": "Yes, look for the 'Rideshare' signs.",
+          "ko": "네, '승차 공유(Rideshare)' 표지판을 찾으세요.",
+          "nuanceKo": "공항에서는 우버 대신 Rideshare라고 적힌 경우가 많습니다.",
+          "highlight": "look for"
+        },
+        {
+          "id": "ep1_l5",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Rideshare, okay. Thank you so much!",
+          "ko": "Rideshare요, 알겠습니다. 정말 감사합니다!",
+          "nuanceKo": "핵심 단어를 되물으며 확인하고 감사 인사를 전합니다.",
+          "highlight": "Thank you so much"
+        }
+      ]
+    },
+    {
+      "id": "ep2",
+      "titleKo": "상황 2. 출구 밖에서 경비원에게 위치 확인하기",
+      "titleEn": "Checking with a Guard Outside",
+      "contextKo": "출구로 나왔지만 헷갈려서 근처에 있는 경비원에게 우버 픽업 존이 맞는지 확인합니다.",
+      "lines": [
+        {
+          "id": "ep2_l1",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Hi, is this the Uber pickup area?",
+          "ko": "안녕하세요, 여기가 우버 타는 곳인가요?",
+          "nuanceKo": "맞는 위치인지 바로 확인할 때 쓰는 표현입니다.",
+          "highlight": "is this the"
+        },
+        {
+          "id": "ep2_l2",
+          "speaker": "Guard",
+          "speakerRole": "경비원",
+          "en": "Not here. This lane is only for taxis.",
+          "ko": "여기가 아니에요. 이 차선은 택시 전용입니다.",
+          "nuanceKo": "부정할 때 길게 말하지 않고 짧게 끊어 말합니다.",
+          "highlight": "only for"
+        },
+        {
+          "id": "ep2_l3",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Oh, sorry! Where should I go then?",
+          "ko": "아, 죄송해요! 그럼 어디로 가야 하나요?",
+          "nuanceKo": "실수를 사과한 뒤 이어서 갈 곳을 묻는 자연스러운 흐름입니다.",
+          "highlight": "Where should I go"
+        },
+        {
+          "id": "ep2_l4",
+          "speaker": "Guard",
+          "speakerRole": "경비원",
+          "en": "Walk down that way and turn left.",
+          "ko": "저쪽으로 쭉 걸어가서 왼쪽으로 도세요.",
+          "nuanceKo": "방향을 손으로 가리키며 안내할 때 흔히 씁니다.",
+          "highlight": "Walk down that way"
+        },
+        {
+          "id": "ep2_l5",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Okay, I see the sign now. Thanks!",
+          "ko": "아, 이제 표지판이 보이네요. 감사합니다!",
+          "nuanceKo": "목적지를 발견했을 때 안도하며 하는 말입니다.",
+          "highlight": "I see the sign"
+        }
+      ]
+    },
+    {
+      "id": "ep3",
+      "titleKo": "상황 3. 우버 기사님과 통화로 위치 맞추기",
+      "titleEn": "Finding Your Uber Driver",
+      "contextKo": "픽업 존에 도착했지만 차가 너무 많아 우버 기사님과 전화로 정확한 위치를 확인합니다.",
+      "lines": [
+        {
+          "id": "ep3_l1",
+          "speaker": "Driver",
+          "speakerRole": "기사님",
+          "en": "Hi, I'm here. Where are you standing?",
+          "ko": "안녕하세요, 도착했어요. 어디에 서 계신가요?",
+          "nuanceKo": "기사님이 도착 후 승객의 위치를 물을 때 자주 씁니다.",
+          "highlight": "Where are you standing"
+        },
+        {
+          "id": "ep3_l2",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "I'm near Zone B, by the big pole.",
+          "ko": "B구역 근처, 큰 기둥 옆에 있어요.",
+          "nuanceKo": "내 위치를 눈에 띄는 지형지물과 함께 알려줄 때 좋습니다.",
+          "highlight": "I'm near"
+        },
+        {
+          "id": "ep3_l3",
+          "speaker": "Driver",
+          "speakerRole": "기사님",
+          "en": "Okay, I see Zone B. What are you wearing?",
+          "ko": "네, B구역 보이네요. 무슨 옷 입고 계신가요?",
+          "nuanceKo": "사람이 많을 때 서로를 쉽게 찾기 위해 묻는 질문입니다.",
+          "highlight": "What are you wearing"
+        },
+        {
+          "id": "ep3_l4",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "I have a blue jacket and a black bag.",
+          "ko": "파란색 재킷에 검은색 가방 메고 있어요.",
+          "nuanceKo": "옷차림이나 소지품을 말할 때 가장 쉬운 표현입니다.",
+          "highlight": "I have a"
+        },
+        {
+          "id": "ep3_l5",
+          "speaker": "Driver",
+          "speakerRole": "기사님",
+          "en": "Got you. I'm pulling up right now.",
+          "ko": "찾았어요. 지금 바로 앞으로 차 대고 있어요.",
+          "nuanceKo": "차를 옆에 세우며 다가갈 때 쓰는 운전 표현입니다.",
+          "highlight": "pulling up"
+        },
+        {
+          "id": "ep3_l6",
+          "speaker": "Me",
+          "speakerRole": "나",
+          "en": "Great, I see your car. Thanks for waiting!",
+          "ko": "좋아요, 차 보여요. 기다려 주셔서 감사해요!",
+          "nuanceKo": "차를 발견하고 고마움을 표현하며 마무리합니다.",
+          "highlight": "Thanks for waiting"
+        }
+      ]
+    }
+  ],
+  "keyPatterns": [
+    {
+      "id": "pat1",
+      "pattern": "where do I catch ~?",
+      "meaningKo": "~는 어디서 타나요?",
+      "usageTipKo": "대중교통이나 택시, 우버를 타는 위치를 물을 때 아주 자주 씁니다.",
+      "examples": [
+        {
+          "en": "Where do I catch the airport bus?",
+          "ko": "공항버스는 어디서 타나요?"
+        },
+        {
+          "en": "Where do I catch a taxi?",
+          "ko": "택시는 어디서 타나요?"
+        }
+      ]
+    },
+    {
+      "id": "pat2",
+      "pattern": "Is there a sign for ~?",
+      "meaningKo": "~ 표지판이 있나요?",
+      "usageTipKo": "공항이나 역에서 안내 표지판을 찾을 때 유용한 표현입니다.",
+      "examples": [
+        {
+          "en": "Is there a sign for baggage claim?",
+          "ko": "수하물 찾는 곳 표지판이 있나요?"
+        },
+        {
+          "en": "Is there a sign for the subway?",
+          "ko": "지하철 표지판이 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "pat3",
+      "pattern": "is this the ~ area?",
+      "meaningKo": "여기가 ~ 구역(장소)인가요?",
+      "usageTipKo": "내가 서 있는 곳이 맞는 장소인지 확인할 때 씁니다.",
+      "examples": [
+        {
+          "en": "Is this the taxi pickup area?",
+          "ko": "여기가 택시 타는 곳인가요?"
+        },
+        {
+          "en": "Is this the waiting area?",
+          "ko": "여기가 대기 구역인가요?"
+        }
+      ]
+    },
+    {
+      "id": "pat4",
+      "pattern": "Where should I go?",
+      "meaningKo": "어디로 가야 하나요?",
+      "usageTipKo": "길을 잃었거나 다른 곳으로 이동해야 할 때 가볍게 묻는 말입니다.",
+      "examples": [
+        {
+          "en": "Where should I go for check-in?",
+          "ko": "체크인하려면 어디로 가야 하나요?"
+        },
+        {
+          "en": "Where should I go next?",
+          "ko": "다음엔 어디로 가야 하나요?"
+        }
+      ]
+    },
+    {
+      "id": "pat5",
+      "pattern": "I'm near ~",
+      "meaningKo": "저 ~ 근처에 있어요.",
+      "usageTipKo": "전화나 문자로 내 위치를 간단히 설명할 때 쓰기 좋습니다.",
+      "examples": [
+        {
+          "en": "I'm near Gate 5.",
+          "ko": "저 5번 게이트 근처에 있어요."
+        },
+        {
+          "en": "I'm near the coffee shop.",
+          "ko": "저 커피숍 근처에 있어요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T20:25:35.584218200+09:00",
+  "topics": [
+    {
+      "id": "20261210_202535_asking-where-to-catch-an-ube",
+      "topic": "공항에서 우버타는 곳 물어보기",
+      "titleEn": "Asking Where to Catch an Uber at the Airport",
+      "titleKo": "공항에서 우버 타는 곳 물어보기",
+      "category": "Travel",
+      "level": "beginner",
+      "episodeCount": 3,
+      "lineCount": 16,
+      "patternCount": 5,
+      "createdAt": "2026-12-10T20:25:35.352808200+09:00",
+      "path": "scripts/20261210_202535_asking-where-to-catch-an-ube.json"
+    }
+  ]
+}
